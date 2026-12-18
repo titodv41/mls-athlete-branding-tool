@@ -31,5 +31,12 @@
 - Business Discovery covers only Business/Creator accounts. Personal and age-gated players will be excluded and must be reported, not dropped silently.
 - The codebook (`0.1.0-provisional`) needs supervisor review and a pilot double-coding round before κ means anything.
 
+## Roster sampling frame (built 2026-12-18, public sources only)
+`scripts/roster_frame/` rebuilds it. Result of the Dec 18 run:
+- 894 players on the Feb 26 MLS roster profiles (30 clubs). The PDF has **no DOB**.
+- DOB of record from official mlssoccer.com pages. 328 agree with Wikidata, 106 are MLS-only (club confirmed), 14 conflicts are blanked for manual review, and 71 have a missing or unconfirmed DOB.
+- 304 on-roster candidates aged 18–23 on 2026-03-01, of which 51 have a loan or unavailable status to review. App suggestion after import: 253 eligible, 108 needs review, 533 ineligible.
+- **No Instagram handles are verified yet** (30 unverified Wikidata leads among the candidates). Transactions during Mar–Jul are not yet checked.
+
 ## Next step once authorized
 Run the feasibility test on 3–5 verified accounts of different account types, then expand toward 10. Compare against a permitted manual reference for 2–3 accounts. Fill in `docs/feasibility_report_TEMPLATE.md`, including coverage, date completeness, field availability, duplicates and every exclusion.

@@ -1,0 +1,8 @@
+SELECT ?player ?playerLabel ?dob ?prec ?teamLabel ?ig WHERE {
+  ?team wdt:P118 wd:Q18543 .
+  ?player wdt:P54 ?team ; p:P569/psv:P569 ?dv .
+  ?dv wikibase:timeValue ?dob ; wikibase:timePrecision ?prec .
+  FILTER(?dob >= "1980-01-01T00:00:00Z"^^xsd:dateTime)
+  OPTIONAL { ?player wdt:P2003 ?ig . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,es,pt,fr". }
+}
