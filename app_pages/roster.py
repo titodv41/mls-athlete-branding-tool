@@ -47,7 +47,7 @@ editable = ["eligibility_decision", "eligibility_reason", "instagram_handle", "h
 st.caption("Editable columns: decision, reason, handle and its verification, account type, membership dates (ISO YYYY-MM-DD). "
            "`eligibility_auto` is a system suggestion only.")
 edited = st.data_editor(
-    view, hide_index=True, use_container_width=True, key="roster_editor",
+    view, hide_index=True, width="stretch", key="roster_editor",
     disabled=[c for c in view.columns if c not in editable],
     column_config={
         "eligibility_decision": st.column_config.SelectboxColumn(options=["eligible", "ineligible", "needs_review"]),

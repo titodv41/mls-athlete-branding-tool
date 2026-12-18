@@ -115,7 +115,7 @@ def import_widget(conn, entity: str, key: str, provider_default: str = "csv_impo
     st.write(pv.counts())
     if pv.already_imported:
         st.warning("This exact file (same checksum) has already been imported.")
-    st.dataframe(pv.to_frame(), use_container_width=True, hide_index=True)
+    st.dataframe(pv.to_frame(), width="stretch", hide_index=True)
     with st.form(f"{key}_commit"):
         note = st.text_area("Authorization note (required): who authorized storing this file locally, and under which approval?")
         reimp = st.checkbox("Allow re-import of an identical file (records a new observation batch)")

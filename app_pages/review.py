@@ -45,7 +45,7 @@ with tab_code:
                 if sug.empty:
                     st.caption("None (or not yet generated).")
                 else:
-                    st.dataframe(sug, hide_index=True, use_container_width=True)
+                    st.dataframe(sug, hide_index=True, width="stretch")
                 st.caption("AI classification: disabled (requires documented approval).")
             with st.form("code_form"):
                 vals = {}
@@ -75,7 +75,7 @@ with tab_adj:
     else:
         key = st.selectbox("Post with ≥2 independent codings", multi.canonical_key.tolist(), key="adj_key")
         indep = q(conn, "SELECT * FROM coding WHERE canonical_key=? AND role='independent'", (key,))
-        st.dataframe(indep.set_index("coder_id")[coding.CODING_FIELDS].T, use_container_width=True)
+        st.dataframe(indep.set_index("coder_id")[coding.CODING_FIELDS].T, width="stretch")
         adjudicator = st.text_input("Adjudicator ID")
         with st.form("adj_form"):
             vals = {}
@@ -102,10 +102,10 @@ with tab_kappa:
         b = st.selectbox("Coder B", coders, index=1)
         if a != b:
             rep = pd.DataFrame(coding.agreement_report(conn, a, b))
-            st.dataframe(rep, hide_index=True, use_container_width=True)
+            st.dataframe(rep, hide_index=True, width="stretch")
             st.caption("κ computed only over posts both coders coded with a non-blank value for that field. "
                        "Small n and skewed prevalence make κ unstable; report n and raw agreement alongside it.")
 
 with tab_book:
     st.dataframe(pd.DataFrame([{"field": k, "values": ", ".join(x for x in v["values"] if x), "definition": v["definition"]}
-                               for k, v in coding.CODEBOOK.items()]), hide_index=True, use_container_width=True)
+                               for k, v in coding.CODEBOOK.items()]), hide_index=True, width="stretch")

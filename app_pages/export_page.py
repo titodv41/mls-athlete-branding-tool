@@ -24,6 +24,6 @@ for k, mime in (("xlsx", "application/vnd.openxmlformats-officedocument.spreadsh
         p = st.session_state[k]
         st.download_button(f"Download {p.name}", p.read_bytes(), file_name=p.name, mime=mime, key=f"dl_{k}")
 with st.expander("Data dictionary"):
-    st.dataframe(tables["Data Dictionary"], hide_index=True, use_container_width=True)
+    st.dataframe(tables["Data Dictionary"], hide_index=True, width="stretch")
 with st.expander("Source restrictions"):
-    st.dataframe(tables["Source Restrictions"], hide_index=True, use_container_width=True)
+    st.dataframe(tables["Source Restrictions"], hide_index=True, width="stretch")

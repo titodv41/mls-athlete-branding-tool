@@ -73,9 +73,9 @@ runs = q(conn, "SELECT run_id, provider, status, started_at_utc, finished_at_utc
 if runs.empty:
     st.caption("No API collection runs yet.")
 else:
-    st.dataframe(runs, hide_index=True, use_container_width=True)
-    st.dataframe(q(conn, "SELECT * FROM run_accounts ORDER BY run_id, handle"), hide_index=True, use_container_width=True)
+    st.dataframe(runs, hide_index=True, width="stretch")
+    st.dataframe(q(conn, "SELECT * FROM run_accounts ORDER BY run_id, handle"), hide_index=True, width="stretch")
 st.subheader("Import batches")
 st.dataframe(q(conn, "SELECT import_id, entity, provider, file_name, substr(file_sha256,1,12) AS sha256_prefix, ingested_at_utc, "
                      "row_count, rows_committed, rows_rejected, authorization_note FROM import_batches ORDER BY ingested_at_utc DESC"),
-             hide_index=True, use_container_width=True)
+             hide_index=True, width="stretch")

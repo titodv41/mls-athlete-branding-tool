@@ -65,7 +65,7 @@ cols = ["canonical_key", "player", "author_handle", "timestamp_utc", "format", "
         "likes_missing_reason", "comments_missing_reason", "followers_snapshot", "captured_at_utc", ENGAGEMENT_RATE_LABEL,
         "membership_status", "providers", "observation_count", "review_status", "review_note", "caption"]
 edited = st.data_editor(
-    v[cols], hide_index=True, use_container_width=True, key="posts_editor",
+    v[cols], hide_index=True, width="stretch", key="posts_editor",
     disabled=[c for c in cols if c not in ("review_status", "review_note")],
     column_config={"permalink": st.column_config.LinkColumn(),
                    "review_status": st.column_config.SelectboxColumn(options=["unreviewed", "reviewed", "flagged"]),
