@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "entity": "posts",
+  "fields": [
+    {
+      "name": "provider_post_id",
+      "kind": "id",
+      "required": false,
+      "description": "Provider's post/media ID (text). Required if permalink missing."
+    },
+    {
+      "name": "permalink",
+      "kind": "url",
+      "required": false,
+      "description": "Instagram permalink; used for cross-provider dedup."
+    },
+    {
+      "name": "author_handle",
+      "kind": "handle",
+      "required": true,
+      "description": "Account that published the post."
+    },
+    {
+      "name": "player_id",
+      "kind": "id",
+      "required": false,
+      "description": "Player ID; if blank, matched via verified handle."
+    },
+    {
+      "name": "timestamp",
+      "kind": "timestamp",
+      "required": true,
+      "description": "Publication time; ISO-8601 with offset, or naive + import timezone."
+    },
+    {
+      "name": "caption",
+      "kind": "text",
+      "required": false,
+      "description": "Caption text (only if storage is permitted)."
+    },
+    {
+      "name": "media_type",
+      "kind": "text",
+      "required": false,
+      "description": "IMAGE / VIDEO / CAROUSEL_ALBUM or photo / reel / carousel."
+    },
+    {
+      "name": "media_product_type",
+      "kind": "text",
+      "required": false,
+      "description": "FEED / REELS / STORY (stories are excluded)."
+    },
+    {
+      "name": "likes",
+      "kind": "count",
+      "required": false,
+      "description": "Visible like count; blank = not observed."
+    },
+    {
+      "name": "comments",
+      "kind": "count",
+      "required": false,
+      "description": "Visible comment count; blank = not observed."
+    },
+    {
+      "name": "views",
+      "kind": "count",
+      "required": false,
+      "description": "View count if provided."
+    },
+    {
+      "name": "captured_at",
+      "kind": "timestamp",
+      "required": false,
+      "description": "When the counts were observed."
+    },
+    {
+      "name": "followers_snapshot",
+      "kind": "count",
+      "required": false,
+      "description": "Follower count observed at captured_at / followers_snapshot_at."
+    },
+    {
+      "name": "followers_snapshot_at",
+      "kind": "timestamp",
+      "required": false,
+      "description": "When the follower count was observed."
+    },
+    {
+      "name": "raw_source_ref",
+      "kind": "text",
+      "required": false,
+      "description": "Reference to raw record (row ID, export file) if permitted."
+    },
+    {
+      "name": "is_synthetic",
+      "kind": "bool",
+      "required": false,
+      "description": "TRUE for synthetic fixture rows only."
+    }
+  ]
+}

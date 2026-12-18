@@ -1,0 +1,15 @@
+{
+  "_comment": "SYNTHETIC example mapping. Replace only after inspecting an authorized sample export.",
+  "provider": "vendor:SYNTHETIC_EXAMPLE",
+  "mapping": {
+    "permalink": "Post URL",
+    "author_handle": "Author",
+    "timestamp": "Published (UTC)",
+    "caption": "Post Text",
+    "media_type": "Type",
+    "likes": "Likes",
+    "comments": "Comments",
+    "captured_at": "Exported At",
+    "is_synthetic": "Synthetic"
+  }
+}

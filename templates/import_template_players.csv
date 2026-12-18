@@ -1,0 +1,2 @@
+player_id,full_name,dob,club,roster_category,on_roster_snapshot,membership_start,membership_end,membership_verified_through,roster_source_url,dob_source_url,transaction_notes,transaction_source_url,instagram_handle,handle_verification_source,handle_verification_status,account_type,is_synthetic
+SYN-P99,SYNTHETIC Example Name,2004-01-31,Example Club,Senior,yes,,,2026-07-31,https://example.org/SYNTHETIC-source,https://example.org/SYNTHETIC-source,,,,,unverified,unknown,TRUE

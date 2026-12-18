@@ -1,0 +1,10 @@
+[project]
+name = "mlsbrand"
+version = "0.1.0"
+description = "Local research tool: MLS emerging-player Instagram branding (provisional, pending IRB)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

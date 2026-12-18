@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "entity": "players",
+  "fields": [
+    {
+      "name": "player_id",
+      "kind": "id",
+      "required": true,
+      "description": "Stable researcher-assigned player ID (text)."
+    },
+    {
+      "name": "full_name",
+      "kind": "text",
+      "required": true,
+      "description": "Full name as on the roster source."
+    },
+    {
+      "name": "dob",
+      "kind": "date",
+      "required": false,
+      "description": "Date of birth, ISO YYYY-MM-DD."
+    },
+    {
+      "name": "club",
+      "kind": "text",
+      "required": false,
+      "description": "Club on the 2026-02-26 snapshot."
+    },
+    {
+      "name": "roster_category",
+      "kind": "text",
+      "required": false,
+      "description": "Roster designation as published (e.g. Senior, Supplemental, Off-roster Homegrown)."
+    },
+    {
+      "name": "on_roster_snapshot",
+      "kind": "bool",
+      "required": false,
+      "description": "Listed on the 2026-02-26 MLS roster profile snapshot (yes/no)."
+    },
+    {
+      "name": "membership_start",
+      "kind": "date",
+      "required": false,
+      "description": "First date of documented first-team membership."
+    },
+    {
+      "name": "membership_end",
+      "kind": "date",
+      "required": false,
+      "description": "Exclusive end date of first-team membership (transfer/loan/waiver)."
+    },
+    {
+      "name": "membership_verified_through",
+      "kind": "date",
+      "required": false,
+      "description": "Last date first-team membership was verified."
+    },
+    {
+      "name": "roster_source_url",
+      "kind": "url",
+      "required": false,
+      "description": "URL supporting roster membership."
+    },
+    {
+      "name": "dob_source_url",
+      "kind": "url",
+      "required": false,
+      "description": "URL supporting date of birth."
+    },
+    {
+      "name": "transaction_notes",
+      "kind": "text",
+      "required": false,
+      "description": "Transfers, loans, status changes through 2026-03-01 and during the window."
+    },
+    {
+      "name": "transaction_source_url",
+      "kind": "url",
+      "required": false,
+      "description": "URL supporting transaction notes."
+    },
+    {
+      "name": "instagram_handle",
+      "kind": "handle",
+      "required": false,
+      "description": "VERIFIED handle only. Leave blank if not verified."
+    },
+    {
+      "name": "handle_verification_source",
+      "kind": "url",
+      "required": false,
+      "description": "Where the handle was verified (club/league page, verified badge)."
+    },
+    {
+      "name": "handle_verification_status",
+      "kind": "text",
+      "required": false,
+      "description": "verified / unverified / no_public_account / ambiguous."
+    },
+    {
+      "name": "account_type",
+      "kind": "text",
+      "required": false,
+      "description": "business / creator / personal / unknown."
+    },
+    {
+      "name": "is_synthetic",
+      "kind": "bool",
+      "required": false,
+      "description": "TRUE for synthetic fixture rows only."
+    }
+  ]
+}
